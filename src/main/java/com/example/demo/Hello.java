@@ -16,8 +16,5 @@ public class Hello {
     @GetMapping("/about")
     public String about(){
         return "this is about page";
-
-
     }
-
 }
